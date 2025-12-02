@@ -1,0 +1,23 @@
+{
+    "name": "advent-of-code-2025",
+    "version": "1.0.0",
+    "main": "index.js",
+    "author": "ssnielsen <soeren.nielsen@me.com>",
+    "license": "MIT",
+    "dependencies": {
+        "@mobily/ts-belt": "3.13.1",
+        "@types/jest": "30.0.0",
+        "@types/node": "24.10.1",
+        "jest": "30.2.0",
+        "ts-jest": "29.4.6",
+        "typescript": "5.9.3"
+    },
+    "scripts": {
+        "build": "tsc",
+        "start": "node src/app.js",
+        "watch": "tsc -w",
+        "test": "jest",
+        "test-watch": "jest --watch"
+    },
+    "packageManager": "yarn@4.10.3"
+}
